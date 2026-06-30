@@ -1,2 +1,3 @@
-# blessedhands-website
-Blessed Hands, LLC marketing website
+# Magica Workspace
+
+Persistent user workspace for Galaxy AI sandbox work.
